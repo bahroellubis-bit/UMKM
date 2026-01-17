@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard UMKM SmartCash</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+  <header class="app-header">
+    <h1>UMKM SmartCash</h1>
+    <p>Dashboard Pencatatan Keuangan UMKM</p>
+  </header>
+
+  <!-- RINGKASAN -->
+  <section class="summary">
+    <div class="summary-card">
+      <span>Total Pendapatan</span>
+      <h2 id="totalPendapatan">Rp 0</h2>
+    </div>
+    <div class="summary-card">
+      <span>Total Transaksi</span>
+      <h2 id="totalTransaksi">0</h2>
+    </div>
+    <div class="summary-card">
+      <span>Rata-rata Penjualan</span>
+      <h2 id="rataRata">Rp 0</h2>
+    </div>
+  </section>
+
+<h2>Input Penjualan</h2>
+
+<input id="produk" placeholder="Nama Produk">
+<input id="harga" type="number" placeholder="Harga">
+<button onclick="tambah()">Tambah</button>
+
+<ul id="list"></ul>
+
+
+  <!-- DATA -->
+  <section class="card">
+    <h3>Daftar Penjualan</h3>
+    <ul id="listPenjualan"></ul>
+  </section>
+
+  <a href="landingpage.html" class="back-link">← Kembali ke Landing Page</a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
